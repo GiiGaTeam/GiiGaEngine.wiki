@@ -1,4 +1,4 @@
-![UseCase](https://github.com/user-attachments/assets/20457fd6-6011-45b7-b2db-87d8248dea50)
+![UseCase](https://github.com/user-attachments/assets/f8fc2ade-b2ce-4ef4-bd78-179daaf5a149)
 
 ```
 @startuml
@@ -8,13 +8,13 @@
 :User: --> (Assemble Scene)
 :User: --> (Save/Load Scene)
 
-(Assemble Scene) <.. (Place Asset On Scene) : extend
+(Assemble Scene) ..> (Place Asset On Scene) : include
 
 (Place Asset On Scene) <.. (Drag Drop Asset To Scene Tree): extend
 
 (Place Asset On Scene) <.. (Drag Drop Asset To ViewPort): extend
 
-(Assemble Scene) <.. (Create New Entity) : extend
+(Assemble Scene) ..> (Create New Entity) : include
 
 (Create New Entity) <.. (Add Components) : extend
 
