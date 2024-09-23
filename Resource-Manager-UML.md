@@ -1,3 +1,5 @@
+![ResourseManager](https://github.com/user-attachments/assets/308f826a-dc26-462f-9eda-186f37ba820d)
+
 ```
 @startuml
 
